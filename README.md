@@ -45,7 +45,7 @@
     ├── Dockerfile
     └── docker-compose.weaviate.yaml
 
-7 directories, 23 files
+8 directories, 23 files
 
 ```
 <!-- DIRECTORY_TREE_END -->
